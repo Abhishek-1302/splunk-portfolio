@@ -1,2 +1,9 @@
-# splunk-portfolio
-Splunk portfolio built in my lab: data onboarding, alert creation, and dashboards for Fortinet firewall + Windows event logs. Demonstrates SOC Analyst L1 skills in log analysis and threat detection.
+# Splunk Portfolio — Abhishek
+
+Hands-on Splunk projects with **Fortinet firewall logs** and **Microsoft Windows security logs**.
+
+### Projects
+1. Fortinet Firewall Analysis — detection of port scans, suspicious outbound, and blocked IPs.
+2. Windows Authentication Monitoring — failed logins, account lockouts, and privilege escalation detections.
+
+Each folder includes sample data, SPL searches, dashboards, and step-by-step runbooks.
